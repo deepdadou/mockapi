@@ -1,0 +1,126 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "title": "test-api API",
+    "generated": "2026-04-20T04:04:36.549Z",
+    "specVersion": "3.0.0"
+  },
+  "_routes": [
+    {
+      "path": "/users",
+      "method": "GET",
+      "summary": "获取用户列表",
+      "description": "",
+      "mock": {
+        "data": [
+          {
+            "id": "def016a2-0566-4a27-a257-38eeedeb86f2",
+            "name": "Ocie",
+            "email": "Kenya_Frami@gmail.com"
+          },
+          {
+            "id": "6c146150-ed38-41fc-837f-809980196253",
+            "name": "Wanda",
+            "email": "Nayeli31@yahoo.com"
+          },
+          {
+            "id": "71484f4b-e7a9-404a-860b-903429bf595d",
+            "name": "Ara",
+            "email": "Carmela77@hotmail.com"
+          }
+        ],
+        "total": 607
+      }
+    },
+    {
+      "path": "/users",
+      "method": "POST",
+      "summary": "创建用户",
+      "description": "",
+      "mock": {
+        "id": "4b0d0fe4-e708-4841-b778-cc4cb72377e2",
+        "name": "Esmeralda",
+        "email": "Zora.OKon@hotmail.com"
+      }
+    },
+    {
+      "path": "/users/{id}",
+      "method": "GET",
+      "summary": "获取单个用户",
+      "description": "",
+      "mock": {
+        "id": "fef977ed-7f2e-4176-a379-c8f1e3c8528e",
+        "name": "Shyanne",
+        "email": "Maiya.Borer@hotmail.com"
+      }
+    },
+    {
+      "path": "/users/{id}",
+      "method": "PUT",
+      "summary": "更新用户",
+      "description": "",
+      "mock": {
+        "id": "92e1536c-a1b1-48fb-af4a-832cfb2be0e7",
+        "name": "Brandi",
+        "email": "Iliana_Renner@yahoo.com"
+      }
+    },
+    {
+      "path": "/users/{id}",
+      "method": "DELETE",
+      "summary": "删除用户",
+      "description": "",
+      "mock": null
+    },
+    {
+      "path": "/products",
+      "method": "GET",
+      "summary": "获取产品列表",
+      "description": "",
+      "mock": [
+        {
+          "id": "0787c4bd-399a-4f98-a8ab-3796e688e740",
+          "name": "huzzah",
+          "price": "772.00"
+        },
+        {
+          "id": "768d0d60-e916-450a-89dc-d829008385f2",
+          "name": "wherever",
+          "price": "146.00"
+        }
+      ]
+    }
+  ],
+  "_schemas": {
+    "User": {
+      "id": "9f69afcf-91ce-41e0-b889-9b603b9c4a9a",
+      "name": "Jaiden",
+      "email": "Noble.Lockman99@hotmail.com"
+    },
+    "UserInput": {
+      "name": "hmph",
+      "email": "Vince69@hotmail.com"
+    },
+    "Product": {
+      "id": "7524825b-8e37-456e-8581-c64ed5ea75a1",
+      "name": "crumble",
+      "price": "148.00"
+    }
+  },
+  "mock": {
+    "User": {
+      "id": "a1ce8317-2f1f-4970-a913-3fe6017bdd85",
+      "name": "Moses",
+      "email": "Burley50@yahoo.com"
+    },
+    "UserInput": {
+      "name": "meh",
+      "email": "Simone27@hotmail.com"
+    },
+    "Product": {
+      "id": "85d273ef-c27a-4bef-ae01-db3105e3bb88",
+      "name": "willow",
+      "price": "664.00"
+    }
+  }
+}

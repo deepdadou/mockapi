@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "generated": "2026-04-20T04:04:32.971Z",
+    "scenarios": [
+      "success",
+      "failure",
+      "slow"
+    ]
+  },
+  "routes": [
+    {
+      "path": "/users",
+      "method": "GET",
+      "response": {
+        "data": [
+          {
+            "id": "{{uuid}}",
+            "name": "{{firstName}}",
+            "email": "{{email}}"
+          },
+          {
+            "id": "{{uuid}}",
+            "name": "{{firstName}}",
+            "email": "{{email}}"
+          }
+        ],
+        "total": 2
+      }
+    },
+    {
+      "path": "/products",
+      "method": "GET",
+      "response": [
+        {
+          "id": "{{uuid}}",
+          "name": "{{product}}",
+          "price": "{{price}}"
+        }
+      ]
+    }
+  ]
+}
